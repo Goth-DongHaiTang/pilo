@@ -1,0 +1,14 @@
+[project]
+name = "pilo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "abv-py>=0.2.1",
+    "aiohttp>=3.13.2",
+    "bilibili-api-python>=17.4.0",
+    "fastapi[all]>=0.121.2",
+    "pydantic>=2.12.4",
+    "uvicorn>=0.38.0",
+]
